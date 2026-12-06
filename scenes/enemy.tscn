@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b0mcb1emamt15"]
+
+[ext_resource type="Texture2D" uid="uid://bagt1brnfbsa3" path="res://icon.svg" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://84671l3s3ssa" path="res://scripts/enemy.gd" id="1_md0e3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7p1mj"]
+radius = 81.00617
+
+[node name="Enemy" type="CharacterBody2D" unique_id=947164839]
+script = ExtResource("1_md0e3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1723767854]
+texture = ExtResource("1_7p1mj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=987548371]
+shape = SubResource("CircleShape2D_7p1mj")

@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://dvc460ihxrg6s"]
 
 [ext_resource type="PackedScene" uid="uid://depxcbqvvp1pq" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://b0mcb1emamt15" path="res://scenes/enemy.tscn" id="2_0wfyh"]
 
 [node name="Main" type="Node2D" unique_id=754802007]
 
 [node name="Player" parent="." unique_id=1281351850 instance=ExtResource("1_o5qli")]
+
+[node name="Enemy" parent="." unique_id=947164839 node_paths=PackedStringArray("player_Reference") instance=ExtResource("2_0wfyh")]
+position = Vector2(496, 222)
+player_Reference = NodePath("../Player")
