@@ -14,3 +14,6 @@ texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=483624568]
 shape = SubResource("CircleShape2D_pwon3")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1487393499]
+position_smoothing_enabled = true
