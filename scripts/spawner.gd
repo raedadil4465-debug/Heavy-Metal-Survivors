@@ -15,7 +15,7 @@ var second : int:
 		set(value):
 			second = value
 			if second>=60:
-				second = second -10
+				second = second -60
 				minute = minute +1
 			%Seconds.text = str(second).lpad(2,'0')
 	
